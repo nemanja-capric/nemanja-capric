@@ -1,15 +1,11 @@
-### Hey, I'm Nemanja 👋
+### Hi there <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="5%">
 
-I'm a software engineer at **[Wonder](https://wonder.design)**, the design tool where what you see is what you ship. You chat with your agent, refine every detail by hand on an HTML canvas, and open a pull request to your real product without leaving it.
+- 🔭&nbsp;&nbsp;Software Engineer at [Wonder](https://wonder.design/)
+- 🎨&nbsp;&nbsp;Building the Wonder desktop app with Svelte, TypeScript & Electron
+- 💬&nbsp;&nbsp;Helping designers ship real code with AI
+- 📫&nbsp;&nbsp;How to reach me: [@nemanjacapricc](https://x.com/nemanjacapricc) on X
+- 🏡&nbsp;&nbsp;Living in Belgrade, Serbia
 
-Most of my time goes into the Wonder desktop app:
+🏆&nbsp;**Current achievements**
 
-- **The canvas.** It's HTML, so a design is 1:1 with the code behind it.
-- **Agent chats.** Attachments, worktrees, background tasks, and making Stop and Send feel instant.
-- **Capture.** A Chrome extension that turns any website into editable Wonder layers.
-
-**Stack:** TypeScript · Svelte · Electron · Tailwind · Yjs · Vitest · Playwright
-
-**Right now:** building my personal site, with Wonder components of course.
-
-**Elsewhere:** [X @nemanjacapricc](https://x.com/nemanjacapricc) · [wonder.design](https://wonder.design)
+[![GitHub Streak](https://streak-stats.demolab.com/?user=nemanja-capric&theme=highcontrast)](https://git.io/streak-stats)
